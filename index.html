@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- SEO -->
+  <title>Panadería Dulce Trigo — Panadería y confitería artesanal en Montevideo</title>
+  <meta name="description" content="Dulce Trigo: panadería y confitería artesanal en Montevideo. Panes recién horneados, tortas y desayunos. Pedidos y reservas por WhatsApp." />
+  <meta name="keywords" content="panadería Montevideo, pan artesanal, tortas Montevideo, desayunos, pastelería, Dulce Trigo" />
+  <meta name="author" content="Dulce Trigo" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#C79A2E" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:title" content="Dulce Trigo — Panadería y confitería artesanal" />
+  <meta property="og:description" content="Panes y tortas artesanales en Montevideo. Pedí por WhatsApp y retiralo en Av. Italia 2456." />
+  <meta property="og:url" content="https://www.dulcetrigo.uy/" />
+  <meta property="og:site_name" content="Dulce Trigo" />
+  <meta property="og:locale" content="es_UY" />
+  <meta property="og:image" content="https://www.dulcetrigo.uy/img/cover-1200x630.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dulce Trigo — Panadería y confitería artesanal" />
+  <meta name="twitter:description" content="Panes y tortas artesanales en Montevideo. Pedidos y reservas por WhatsApp." />
+  <meta name="twitter:image" content="https://www.dulcetrigo.uy/img/cover-1200x630.jpg" />
+
+  <!-- Canonical / Local -->
+  <link rel="canonical" href="https://www.dulcetrigo.uy/" />
+  <meta name="geo.region" content="UY-MO" />
+  <meta name="geo.placename" content="Montevideo, Uruguay" />
+  <meta name="geo.position" content="-34.901112;-56.164531" />
+  <meta name="ICBM" content="-34.901112, -56.164531" />
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --gold: #C79A2E;       /* dorado */
+      --cream: #F8F3EA;      /* crema */
+      --brown: #6E4F32;      /* marrón suave */
+      --muted: #9b8f86;
+    }
+    body{font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, Arial; background:var(--cream); color:var(--brown); -webkit-font-smoothing:antialiased;}
+    .navbar{background:linear-gradient(180deg, rgba(110,79,50,0.95), rgba(110,79,50,0.92));}
+    .brand{font-weight:700;color:var(--cream)}
+    .accent{color:var(--gold)}
+    .hero{
+      background: url('https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+      padding:6rem 0; position:relative; color:#fff;
+    }
+    .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(46,42,38,0.35), rgba(46,42,38,0.55));}
+    .hero .container{position:relative;z-index:2}
+    .chip{background:rgba(0,0,0,0.28);padding:.35rem .6rem;border-radius:999px;font-size:.9rem;color:#fff}
+    .card-service{border:0;background:linear-gradient(180deg,#fff,#fbf7f2);box-shadow:0 6px 18px rgba(46,42,38,0.06)}
+    .btn-gold{background:var(--gold);border-color:var(--gold);color:#fff}
+    .gallery-img{height:220px;object-fit:cover;width:100%;border-radius:.5rem;cursor:pointer}
+    .footer{background:var(--brown);color:var(--cream)}
+    .card:hover{transform:translateY(-6px);transition:.28s ease;box-shadow:0 12px 30px rgba(46,42,38,0.12)}
+    @media(min-width:992px){.hero{padding:8rem 0}.gallery-img{height:260px}}
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#inicio">
+        <div class="me-2" style="width:48px;height:48px;background:var(--gold);border-radius:10px;display:grid;place-items:center;color:var(--brown);font-weight:800">DT</div>
+        <span class="brand">Dulce <span class="accent">Trigo</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li class="nav-item ms-3"><a class="btn btn-gold" href="https://wa.me/59899456789" target="_blank" rel="noopener">Pedir por WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="inicio" class="hero mb-5">
+    <div class="container text-center text-md-start">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <span class="chip">Panadería • Tortas • Desayunos</span>
+          <h1 class="display-5 mt-3">Panes artesanales y tortas caseras en <span class="accent">Dulce Trigo</span></h1>
+          <p class="lead mt-2" style="max-width:560px">Panes recién horneados en mostrador de madera, recetas tradicionales y sabores únicos. Pedidos para eventos y desayunos especiales.</p>
+          <div class="mt-4">
+            <a class="btn btn-light me-2" href="#productos">Ver productos</a>
+            <a class="btn btn-outline-light" href="#contacto">Reservá tu pedido</a>
+          </div>
+        </div>
+        <div class="col-lg-5 d-none d-lg-block">
+          <img src="/img/hero-bread.jpg" alt="Panes recién horneados en mostrador de madera" class="img-fluid rounded shadow">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SOBRE NOSOTROS -->
+  <section id="sobre" class="py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <h2>Sobre <span class="accent">Dulce Trigo</span></h2>
+          <p class="text-muted">Somos una panadería artesanal en Montevideo que combina técnicas tradicionales con ingredientes de primera calidad. Horneamos cada día con recetas propias para ofrecer panes, tortas y desayunos que enamoran.</p>
+          <ul class="mb-3">
+            <li>Pan diario con masa madre y levados largos</li>
+            <li>Tortas y postres por encargo</li>
+            <li>Desayunos y combos para empresas</li>
+          </ul>
+          <a class="btn btn-outline-secondary" href="#contacto">Hacenos un pedido</a>
+        </div>
+        <div class="col-md-6 mt-4 mt-md-0">
+          <div class="card card-service p-3">
+            <div class="card-body d-flex gap-3 align-items-center">
+              <div style="width:72px;height:72px;border-radius:12px;background:var(--brown);display:grid;place-items:center;color:var(--cream);font-weight:700">🥖</div>
+              <div>
+                <h5 class="mb-1">Calidad y tradición</h5>
+                <p class="mb-0 text-muted">Ingredientes locales, procesos cuidados y atención personalizada para cada pedido.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTOS / SERVICIOS -->
+  <section id="productos" class="py-5 bg-white">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Nuestros productos</h2>
+        <a class="text-muted small" href="#contacto">Pedidos personalizados • Entregas</a>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="card p-3 h-100">
+            <h5><i class="fa-solid fa-bread-slice me-2 text-muted"></i>Panes artesanales</h5>
+            <p class="text-muted small">Baguettes, focaccias y panes de masa madre horneados diariamente.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <strong>Desde $150</strong>
+              <a class="btn btn-sm btn-outline-primary" href="https://wa.me/59899456789" target="_blank">Pedir</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card p-3 h-100">
+            <h5><i class="fa-solid fa-birthday-cake me-2 text-muted"></i>Tortas y pastelería</h5>
+            <p class="text-muted small">Tortas personalizadas para eventos, cumpleaños y mesas dulces.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <strong>Desde $1200</strong>
+              <a class="btn btn-sm btn-outline-primary" href="#contacto">Consultar</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card p-3 h-100">
+            <h5><i class="fa-solid fa-mug-saucer me-2 text-muted"></i>Desayunos y combos</h5>
+            <p class="text-muted small">Desayunos armados, café de especialidad y combos para empresas.</p>
+            <div class="mt-auto d-flex justify-content-between align-items-center">
+              <strong>Desde $450</strong>
+              <a class="btn btn-sm btn-outline-primary" href="#contacto">Solicitar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section id="galeria" class="py-5">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Galería</h2>
+        <p class="text-muted small mb-0">Tortas • Desayunos • Panes</p>
+      </div>
+      <div class="row g-3 mt-2">
+        <div class="col-6 col-md-3"><img src="/img/gal-1.jpg" class="gallery-img" alt="Tortas artesanales" data-bs-toggle="modal" data-bs-target="#lightbox"></div>
+        <div class="col-6 col-md-3"><img src="/img/gal-2.jpg" class="gallery-img" alt="Desayunos" data-bs-toggle="modal" data-bs-target="#lightbox"></div>
+        <div class="col-6 col-md-3"><img src="/img/gal-3.jpg" class="gallery-img" alt="Panes en mostrador" data-bs-toggle="modal" data-bs-target="#lightbox"></div>
+        <div class="col-6 col-md-3"><img src="/img/gal-4.jpg" class="gallery-img" alt="Torta por encargo" data-bs-toggle="modal" data-bs-target="#lightbox"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="modal fade" id="lightbox" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content bg-transparent border-0">
+        <div class="modal-body p-0">
+          <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-3" data-bs-dismiss="modal"></button>
+          <img src="" alt="" id="lightbox-img" class="w-100 rounded">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-start g-4">
+        <!-- INFO -->
+        <div class="col-lg-6">
+          <h2 class="mb-3">Contacto</h2>
+          <p class="text-muted"><i class="fas fa-map-marker-alt me-2"></i>Av. Italia 2456, Montevideo<br>
+          <i class="fab fa-whatsapp me-2 text-success"></i>
+          <a href="https://wa.me/59899456789" target="_blank" class="text-success fw-semibold text-decoration-none">+598 99 456 789</a></p>
+
+          <ul class="list-unstyled mb-4">
+            <li><strong>Horario:</strong> Lun - Vie 07:00 - 19:00 • Sáb 08:00 - 14:00</li>
+            <li class="mt-2"><strong>Redes:</strong>
+              <a href="https://www.instagram.com/dulcetrigo" target="_blank" class="text-dark text-decoration-none me-3"><i class="fab fa-instagram text-danger"></i> Instagram</a>
+              <a href="https://www.facebook.com/dulcetrigo" target="_blank" class="text-dark text-decoration-none"><i class="fab fa-facebook-f text-primary"></i> Facebook</a>
+            </li>
+          </ul>
+
+          <!-- MAPA: dirección Av. Italia 2456 (embed) -->
+          <div class="ratio ratio-16x9 rounded shadow-sm">
+            <iframe
+              src="https://www.google.com/maps?q=Av.+Italia+2456,+Montevideo&output=embed"
+              width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- FORM -->
+        <div class="col-lg-6">
+          <div class="card shadow-sm border-0 p-4">
+            <h5 class="mb-3"><i class="fas fa-envelope-open-text me-2 text-secondary"></i> Hacé tu pedido / Consultas</h5>
+            <form id="contactForm">
+              <div class="mb-3">
+                <label class="form-label">Nombre</label>
+                <input type="text" id="name" class="form-control" placeholder="Tu nombre" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Teléfono / WhatsApp</label>
+                <input type="tel" id="phone" class="form-control" placeholder="+598 ..." inputmode="tel">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Correo</label>
+                <input type="email" id="email" class="form-control" placeholder="tu@email.com">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Mensaje / Pedido</label>
+                <textarea id="message" rows="4" class="form-control" placeholder="Escribí tu pedido o consulta..." required></textarea>
+              </div>
+              <button class="btn btn-success w-100" type="submit"><i class="fab fa-whatsapp me-2"></i> Enviar por WhatsApp & Email</button>
+              <small class="text-muted d-block mt-2">Al enviar recibirás un mensaje en WhatsApp y se abrirá tu cliente de correo como alternativa.</small>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PEDIDOS PERSONALIZADOS (EXTRA) -->
+  <section id="pedidos" class="py-5">
+    <div class="container">
+      <h2>Pedidos personalizados</h2>
+      <p class="text-muted">Tortas y mesas dulces para eventos. Contanos tu idea y te armamos un presupuesto a medida.</p>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="card p-3 h-100">
+            <h5><i class="fa-solid fa-heart me-2 text-muted"></i> Bodas & Eventos</h5>
+            <p class="text-muted small">Tortas de diseño y catering dulce para eventos especiales.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-3 h-100">
+            <h5><i class="fa-solid fa-cake-slice me-2 text-muted"></i> Cumpleaños</h5>
+            <p class="text-muted small">Tortas personalizadas y mesas temáticas para todas las edades.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-3 h-100">
+            <h5><i class="fa-solid fa-briefcase me-2 text-muted"></i> Empresas</h5>
+            <p class="text-muted small">Desayunos y combos para reuniones y eventos corporativos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer py-3 mt-5 border-top bg-white">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center text-muted">
+      <div>
+        <strong class="text-dark">Dulce Trigo</strong><br>
+        <small>Av. Italia 2456, Montevideo • Tel: +598 99 456 789</small>
+      </div>
+      <div class="text-md-end">
+        <small>© <span id="year"></span> Dulce Trigo</small><br>
+        <small>Desarrollado por <a href="https://www.noblecodeweb.uy" target="_blank" class="text-dark fw-semibold text-decoration-none">Noble Code Web</a></small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Año dinámico
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Lightbox para galería
+    document.querySelectorAll('.gallery-img').forEach(img => {
+      img.addEventListener('click', e => {
+        const src = e.target.getAttribute('src');
+        const alt = e.target.getAttribute('alt') || '';
+        document.getElementById('lightbox-img').setAttribute('src', src);
+        document.getElementById('lightbox-img').setAttribute('alt', alt);
+      });
+    });
+
+    // Formulario: abrir WhatsApp y mail sin perder funcionalidad
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      if(!name || !message){
+        alert('Por favor completá tu nombre y mensaje.');
+        return;
+      }
+
+      // Mensaje para WhatsApp
+      const waText = `Hola! 👋 Soy ${name}.%0A📞 Teléfono: ${phone || 'No especificado'}%0A✉️ Correo: ${email || 'No especificado'}%0A%0A📝 Pedido/Consulta:%0A${encodeURIComponent(message)}`;
+      window.open(`https://wa.me/59899456789?text=${waText}`, '_blank');
+
+      // Abrir cliente de correo como alternativa
+      const subject = encodeURIComponent('Pedido / Consulta desde sitio - Dulce Trigo');
+      const body = encodeURIComponent(`Nombre: ${name}\nTeléfono: ${phone}\nCorreo: ${email}\n\nPedido/Consulta:\n${message}`);
+      window.location.href = `mailto:contacto@dulcetrigo.uy?subject=${subject}&body=${body}`;
+    });
+
+    // Navbar sombra al hacer scroll
+    window.addEventListener('scroll', ()=> {
+      document.querySelector('.navbar').classList.toggle('shadow-sm', window.scrollY > 50);
+    });
+
+    // Smooth scroll para anclas
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e){
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+      });
+    });
+  </script>
+
+  <!-- JSON-LD Schema (Local Business: Bakery) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"FoodEstablishment",
+    "name":"Dulce Trigo",
+    "url":"https://www.dulcetrigo.uy/",
+    "telephone":"+59899456789",
+    "email":"contacto@dulcetrigo.uy",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"Av. Italia 2456",
+      "addressLocality":"Montevideo",
+      "addressCountry":"UY"
+    },
+    "geo":{"@type":"GeoCoordinates","latitude":-34.901112,"longitude":-56.164531},
+    "image":"https://www.dulcetrigo.uy/img/cover-1200x630.jpg",
+    "priceRange":"$",
+    "servesCuisine":"Bakery",
+    "description":"Panadería y confitería artesanal en Montevideo. Panes, tortas y desayunos por pedido.",
+    "openingHours":"Mo-Fr 07:00-19:00, Sa 08:00-14:00",
+    "sameAs":["https://www.instagram.com/dulcetrigo","https://www.facebook.com/dulcetrigo"]
+  }
+  </script>
+</body>
+</html>
